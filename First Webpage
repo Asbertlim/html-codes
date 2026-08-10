@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Edbert's Website</title>
+  </head>
+  <body>
+    <h2>Edbert's Website</h2>
+	<hr>
+    <h3>About Me</h3>
+    <p>Hello! My name is <strong>Edbert</strong> and I am a seconday student in <strong><em>Ngee Ann Secondary School</em></strong> in Singapore. I am one of the <mark>Asean Scholarship Recipients of 2026</mark> and I took Computing as my subject combination in my school.</p>
+	<img src="ESP.jpeg" alt="an image of ESP 32">
+    <hr>
+      
+    <h3>Interests</h3>
+	<h4>My Hobbies</h4>
+      <ul>
+        <li>Technology
+          <ul>
+            <li>Coding</li>	
+            <li>Exploring AI tools</li>	
+			<li>Github</li>	
+		  </ul>
+        </li>
+        <li>Sports
+          <ul>
+            <li>Basketball</li>	
+            <li>Table Tennis</li>	
+			<li>Running</li>	
+		  </ul>
+		</li>
+      </ul>
+      <h4>My Skills</h4>
+        <ol>
+          <li>Python Coding</li>
+          <li>Basketball</li>
+          <li>AI</li>
+          <li>3D Design</li>
+      </ol>
+      <hr>
+        	
+      <h3>My Study Schedule</h3>
+    <table>
+      <tr>
+        <th>Day</th>
+        <th>Subject</th>
+		<th>Study Time</th>
+      </tr>
+
+	 <tr>
+        <td>Monday</td>
+       <td><mark>Mathematics</mark></td>
+		<td>1 hour</td>
+      </tr>
+
+	<tr>
+        <td>Tuesday</td>
+       <td>Computing</td>
+		<td>1.5 hours</td>
+      </tr>
+
+      <tr>
+        <td>Wednesday</td>
+       <td>Physics</td>
+		<td>1 hour</td>
+      </tr>
+      	
+		<tr>
+        <td>Thursday</td>
+       <td>English</td>
+		<td>45 minutes</Etd>
+	  </tr>
+      
+		<tr>
+        <td>Friday</td>
+       <td><strong>Machine Learning</strong></td>
+		<td>1.5 hours</td>
+	  </tr>
+      </table>
+        <hr>
+      <h3>Contact and Feedback</h3>
+          <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name"><br>
+
+			  <label for="subject">Favourite Subject:				</label>
+			  <select id="subject">
+		      <option>Mathematics</option>
+		      <option>Physics</option>
+		      <option>Chemistry</option>
+		      <option>Computing</option>
+		      <option>English</option>
+              </select><br>
+              
+              <label for="interest">Interests:</label>				<br>
+			<input type="checkbox" id="ai" 		name="interest" value="ai">	
+         	<label for="ai">Artificial Intelligence</label><br>
+			<input type="checkbox" id="medicine" name="interest" value="medicine">	
+              <label for="medicine">Medicine</label><br>
+			<input type="checkbox" id="mathematics" name="interest" value="mathematics">	
+              <label for="mathematics">Mathematics</label><br>
+			<input type="checkbox" id="game" name="interest" value="game">	
+              <label for="game">Gaming</label>
+              <p>How difficult is your study routine?</p>
+              <input type="radio" id="easy" name="difficulty" value ="easy">
+                <label for="easy">Easy</label><br>
+		  <input type="radio" id="medium" name="difficulty" value ="medium">
+            <label for="Medium">Medium</label><br>
+		  <input type="radio" id="hard" name="difficulty" value ="hard">
+            <label for="hard">Hard</label><br><br>
+            <label for="feedback">Feedback:</label><br>
+            <textarea id="feedback"></textarea>
+		<button type="submit">Submit</button>
+		  </form>	
+  </body>
+
+</html>
