@@ -2,23 +2,25 @@
 <html>
   <head>
     <title>Edbert's Website</title>
+	<link rel="stylesheet" href="style.css">
   </head>
   <body>
-    <h2>Edbert's Website</h2>
-	<hr>
-    <h3>About Me</h3>
+    <h1 id="main-title">Edbert's Website</h1>
+    <hr>
+    <div class="card">
+    <h3 class="section-title">About Me</h3>
     <p>Hello! My name is <strong>Edbert</strong> and I am a seconday student in <strong><em>Ngee Ann Secondary School</em></strong> in Singapore. I am one of the <mark>Asean Scholarship Recipients of 2026</mark> and I took Computing as my subject combination in my school.</p>
 	<img src="ESP.jpeg" alt="an image of ESP 32">
     <hr>
-      
-    <h3>Interests</h3>
+    </div>
+    <h3 class="section-title">Interests</h3>
 	<h4>My Hobbies</h4>
       <ul>
         <li>Technology
           <ul>
-            <li>Coding</li>	
-            <li>Exploring AI tools</li>	
-			<li>Github</li>	
+            <li class="highlight">Coding</li>	
+            <li class="highlight">Exploring AI tools</li>
+			<li class="highlight">Github</li>	
 		  </ul>
         </li>
         <li>Sports
@@ -38,7 +40,7 @@
       </ol>
       <hr>
         	
-      <h3>My Study Schedule</h3>
+      <h3 class="section-title">My Study Schedule</h3>
     <table>
       <tr>
         <th>Day</th>
@@ -77,7 +79,7 @@
 	  </tr>
       </table>
         <hr>
-      <h3>Contact and Feedback</h3>
+      <h3 class="section-title">Contact and Feedback</h3>
           <form>
             <label for="name">Name:</label>
             <input type="text" id="name"><br>
